@@ -6,7 +6,7 @@
 **Sobrevive al brote. Administra tus recursos. Resiste la noche.**
 
 <!-- BOTONES PRINCIPALES -->
-<a href="TU_LINK_DE_NETLIFY_AQUI" target="_blank">
+<a href="https://public-url-file-fcc3af.netlify.app" target="_blank">
   <img src="https://img.shields.io/badge/▶_JUGAR_YA-16A34A?style=for-the-badge&logo=netlify&logoColor=white" alt="Jugar Ya" />
 </a>
 <a href="#más-del-juego">
@@ -48,7 +48,7 @@
 <details>
 <summary><b>🚀 Estado del proyecto y despliegue</b></summary>
 
-* Jugable directamente en el navegador a través de **Netlify**.
+* Jugable directamente en el navegador a través de **[Netlify](https://public-url-file-fcc3af.netlify.app)**.
 * En desarrollo activo: se irán sumando mejoras, ajustes de balance y nuevo contenido.
 
 </details>
@@ -66,10 +66,10 @@
 ---
 
 <div align="center">
-https://public-url-file-fcc3af.netlify.app
+
 ¿Listo para enfrentar la horda?
 
-<a href="TU_LINK_DE_NETLIFY_AQUI" target="_blank">
+<a href="https://public-url-file-fcc3af.netlify.app" target="_blank">
   <img src="https://img.shields.io/badge/▶_JUGAR_Z--ZERO_EN_NETLIFY-16A34A?style=for-the-badge&logo=netlify&logoColor=white" alt="Jugar Z-Zero en Netlify" />
 </a>
 
