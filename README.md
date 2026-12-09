@@ -66,7 +66,7 @@
 ---
 
 <div align="center">
-
+https://public-url-file-fcc3af.netlify.app
 ¿Listo para enfrentar la horda?
 
 <a href="TU_LINK_DE_NETLIFY_AQUI" target="_blank">
